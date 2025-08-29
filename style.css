@@ -1,0 +1,158 @@
+/* Font import */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Nền và font chung */
+.stApp {
+    background: linear-gradient(to right bottom, #ece9e6, #ffffff); /* Subtle gradient background */
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    animation: fadeIn 0.5s ease-out;
+    padding: 35px 45px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Header */
+.header-container {
+    text-align: center;
+    padding: 20px 0 30px 0; /* More space below header */
+}
+.header-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8em; /* Larger title */
+    font-weight: 800;
+    color: #334466; /* Darker blue for prominence */
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* More pronounced shadow */
+}
+.header-subtitle {
+    color: #7f8c8d;
+    font-size: 1.15em;
+    font-weight: 400;
+}
+
+/* Khung bao input */
+.input-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+    margin-top: 30px;
+}
+
+/* Section headers */
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #4a69bd; /* Blue for section headers */
+    font-weight: 700;
+    margin-top: 0; /* Adjusted for the card layout */
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+/* Form nhập liệu labels */
+.st-emotion-cache-1gxlq8b.e1f1d6gn2 {
+    font-family: 'Roboto', sans-serif;
+    color: #555;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+/* Nút bấm */
+div.stButton > button {
+    width: 100%;
+    padding: 18px 20px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #6dd5ed 0%, #2193b0 100%);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.25em;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(33, 147, 176, 0.25);
+    margin-top: 30px;
+}
+div.stButton > button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(33, 147, 176, 0.4);
+    background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+}
+
+/* Hộp kết quả */
+.result-box {
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    background: #f0f8ff;
+    border: 1px solid #cceeff;
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.08);
+}
+.result-text {
+    font-size: 1.3em;
+    color: #0056b3;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.result-score {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5em;
+    font-weight: 900;
+    color: #28a745;
+    margin: 15px 0;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+.stProgress > div > div {
+    height: 15px;
+    border-radius: 8px;
+    background-color: #e9ecef;
+}
+.stProgress > div > div > div > div {
+    background-color: #28a745;
+    border-radius: 8px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* Thông báo (info, error) */
+.stAlert {
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 1em;
+    padding: 15px;
+}
+.stAlert.info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border-color: #bee5eb;
+}
+.stAlert.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+/* Sidebar */
+.st-emotion-cache-1f1j7v5.e10mr9111 {
+    background: #fdfdfd;
+    border-right: 1px solid #e0e0e0;
+    box-shadow: 2px 0 15px rgba(0,0,0,0.05);
+}
+.st-emotion-cache-1f1j7v5.e10mr9111 h3 {
+    border-bottom: none;
+}
+
+/* Footer */
+.footer {
+    color: #adb5bd;
+    font-size: 0.85em;
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
